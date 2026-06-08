@@ -1,0 +1,7 @@
+{
+  "name": "claude-agents-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo codebase for the Claude Agents series (EP01). Contains intentional, real issues used in on-camera reviews.",
+  "scripts": { "test": "node -e \"console.log('no tests yet')\"" }
+}
