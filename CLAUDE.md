@@ -5,16 +5,22 @@
 - Entry point: src/index.js
 - Tests: npm test
 
-## Independent Modules
-| Module | Directory | Notes |
-|--------|-----------|-------|
-| Auth   | src/auth/ | login + tokens |
-| API    | src/api/  | endpoints |
-| Utils  | src/utils/| helpers |
+## Agent Delegation Rules
+Use a sub-agent when:
+- The task is read-only research or analysis
+- The output would be noisy (logs, search results, long files)
+- The work is independent from my current task
+- A specialist perspective would improve quality
 
-## Code Review Protocol
-When reviewing code, always:
-1. Check for security problems first
-2. Flag performance issues
-3. Give specific fixes with the file and line
-4. Note anything that breaks our conventions
+Keep work in the main conversation when:
+- The task needs frequent user input
+- The change is small and targeted
+- Multiple steps share important context
+- The work modifies shared files
+
+When delegating, always include:
+- Scope
+- Relevant files or directories
+- Success criteria
+- Expected output format
+- Constraints (especially whether the agent may edit files)
